@@ -9,6 +9,12 @@ import org.springframework.web.bind.annotation.RestControllerAdvice;
 
 @RestControllerAdvice
 public class GlobalExceptionHandler {
+  @ExceptionHandler({org.springframework.web.method.annotation.MethodArgumentTypeMismatchException.class,
+      org.springframework.web.bind.MissingServletRequestParameterException.class})
+  public ResponseEntity<ApiErrorResponse> handleInvalidParameter(Exception ex) {
+    return ResponseEntity.badRequest().body(new ApiErrorResponse("Invalid request parameter"));
+  }
+
   @ExceptionHandler(ApiException.class)
   public ResponseEntity<ApiErrorResponse> handleApiException(ApiException ex) {
     return ResponseEntity.status(ex.getStatus()).body(new ApiErrorResponse(ex.getMessage()));
