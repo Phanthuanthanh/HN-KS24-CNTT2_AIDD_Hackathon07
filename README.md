@@ -1,5 +1,7 @@
 # ClinicQ - Hackathon 01, đề 07
 
+**Phan Thuận Thành** · HN-KS24-CNTT2
+
 Ứng dụng quản lý lịch khám: Java 17 / Spring Boot 3 / MySQL 8, React 18 / Vite. Đã triển khai tìm tên và chuyên khoa, check-in, đổi lịch có phí và lịch sử, hoàn tất khám với HEALTH10, báo cáo theo bác sĩ.
 
 - [Phiếu nộp bài và bằng chứng](submission.md)
@@ -73,4 +75,4 @@ Trong phiên triển khai đã dùng MySQL 8.0.45 riêng tại `../tmp/mysql-dat
 
 Đến trễ quá 15 phút: 409, vẫn BOOKED, không thu phí, lễ tân thực hiện đổi lịch. Dữ liệu mẫu có số lần đổi cũ nhưng không có chi tiết; ứng dụng chỉ hiển thị lịch sử được lưu thật.
 
-Chưa xuất bản lên GitHub và chưa nộp hệ thống thi vì chưa có tên lớp, họ tên và tài khoản/repository đích. Không điền thông tin cá nhân giả. Gốc Git là thư mục `starter-kit`, bao gồm cả `submission.md` và `sample-agent.diff`.
+Repository dự kiến mang tên `HN-KS24-CNTT2_AIDD_Hackathon01`. Chưa cấu hình GitHub remote và chưa nộp liên kết lên hệ thống thi. Gốc Git là thư mục `starter-kit`, bao gồm `submission.md` và `sample-agent.diff`.

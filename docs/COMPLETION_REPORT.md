@@ -1,5 +1,7 @@
 # Báo cáo triển khai và đối chiếu yêu cầu
 
+**Phan Thuận Thành** · HN-KS24-CNTT2
+
 ## Kết quả sản phẩm
 
 | Yêu cầu đề | Kết quả triển khai | Kiểm chứng |
@@ -32,6 +34,6 @@
 
 ## Phần người nộp cần bổ sung
 
-Họ tên, lớp, repository GitHub theo cú pháp `[Tên Lớp]_AIDD_Hackathon01`, đẩy Git lên tài khoản của mình rồi nộp link trên hệ thống thi. Chưa thực hiện các bước này vì chưa có thông tin hoặc tài khoản đích. IDE đang dùng trong phiên là Codex; yêu cầu dùng Antigravity IDE của kỳ thi cần người dự thi tự đáp ứng, không ghi nhận giả là đã dùng.
+Repository dự kiến mang tên `HN-KS24-CNTT2_AIDD_Hackathon01`. Chưa cấu hình GitHub remote và chưa nộp liên kết lên hệ thống thi. Phiên triển khai dùng Codex. Yêu cầu sử dụng Antigravity IDE chưa được xác nhận.
 
 Máy hiện có JDK17 và JDK25; build được chạy bằng JDK17. MySQL3306 không bị thay đổi. Phiên kiểm tra dùng MySQL3307 riêng và kết nối bằng biến môi trường của backend; `.env` cá nhân vẫn không đưa vào Git.

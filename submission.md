@@ -1,8 +1,10 @@
 # PHIẾU NỘP BÀI - HACKATHON 01
 
 - **Mã đề:** 07
-- **Họ tên / lớp:** Chưa được cung cấp, người nộp bổ sung.
-- **Repository GitHub:** Chưa xuất bản; cần đích `[Tên Lớp]_AIDD_Hackathon01`.
+- **Họ và tên:** Phan Thuận Thành
+- **Lớp:** HN-KS24-CNTT2
+- **Tên repository GitHub:** `HN-KS24-CNTT2_AIDD_Hackathon01`
+- **Link repository GitHub:** Chưa xuất bản.
 - **Hệ điều hành:** Windows.
 - **Runtime kiểm tra:** Java17, MySQL8.0.45, Node.js22.19.0, npm10.9.3, React18/Vite5.
 - **IDE sử dụng thực tế:** Codex. Người dự thi cần tự đáp ứng yêu cầu Antigravity IDE; không xác nhận giả.
@@ -220,4 +222,4 @@ Gradle wrapper8.10.2 gốc + Java17: `gradlew.bat test bootJar` thành công (ex
 
 Phạm vi: backend/frontend4.1-4.3, CORS loopback, favicon để Console sạch; test/tài liệu/bằng chứng. Không sửa seed, diff mẫu, TODAY hay stack. Không track .env, build, .gradle, node_modules, dist. Các asset build không đưa vào Git.
 
-Thông tin cá nhân, GitHub và nộp hệ thống thi chưa thực hiện do chưa có đích/tài khoản. Mã và tài liệu đã hoàn thành cục bộ; README hướng dẫn chạy lại, docs/COMPLETION_REPORT.md đối chiếu từng yêu cầu.
+Chưa có liên kết GitHub để nộp lên hệ thống thi. Xem hướng dẫn chạy trong [README](README.md) và [báo cáo đối chiếu yêu cầu](docs/COMPLETION_REPORT.md).
