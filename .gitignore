@@ -1,0 +1,5 @@
+.env
+**/.env
+.idea/
+.local/
+docs/evidence/backend-run.txt

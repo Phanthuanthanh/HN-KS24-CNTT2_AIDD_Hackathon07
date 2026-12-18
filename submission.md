@@ -161,6 +161,8 @@ Gốc Git là `starter-kit/`. Commit đầu giữ nguyên starter. Có các comm
 
 <!-- GIT_EVIDENCE -->
 
+Gradle wrapper8.10.2 gốc + Java17: `gradlew.bat test bootJar` thành công (exit0). `gradlew.bat bootRun` khởi động thành công cổng8080, health trả TODAY2026-12-23. Kết nối CSDL thử bằng DB_URL3307 và đối số `--spring.datasource.password=` vì biến môi trường rỗng bị PowerShell bỏ, trong khi .env gốc vẫn chứa mật khẩu mẫu. Bằng chứng: backend-build.txt, backend-startup.txt, frontend-build.txt.
+
 Phạm vi: backend/frontend4.1-4.3, CORS loopback, favicon để Console sạch; test/tài liệu/bằng chứng. Không sửa seed, diff mẫu, TODAY hay stack. Không track .env, build, .gradle, node_modules, dist. Các asset build không đưa vào Git.
 
 Thông tin cá nhân, GitHub và nộp hệ thống thi chưa thực hiện do chưa có đích/tài khoản. Mã và tài liệu đã hoàn thành cục bộ; README hướng dẫn chạy lại, docs/COMPLETION_REPORT.md đối chiếu từng yêu cầu.

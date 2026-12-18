@@ -1,0 +1,40 @@
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :resolveMainClassName UP-TO-DATE
+
+> Task :bootRun
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.5)
+
+2026-12-18T08:11:44.320+07:00  INFO 19012 --- [           main] com.clinicq.ClinicQApplication           : Starting ClinicQApplication using Java 17.0.12 with PID 19012 (C:\Users\pc\Downloads\AIDD_Hackathon01_Exam07_starter-kit\starter-kit\clinicq-booking\backend\build\classes\java\main started by pc in C:\Users\pc\Downloads\AIDD_Hackathon01_Exam07_starter-kit\starter-kit\clinicq-booking\backend)
+2026-12-18T08:11:44.322+07:00  INFO 19012 --- [           main] com.clinicq.ClinicQApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-12-18T08:11:44.755+07:00  INFO 19012 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-18T08:11:44.804+07:00  INFO 19012 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 44 ms. Found 3 JPA repository interfaces.
+2026-12-18T08:11:45.206+07:00  INFO 19012 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-12-18T08:11:45.216+07:00  INFO 19012 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-18T08:11:45.216+07:00  INFO 19012 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-12-18T08:11:45.258+07:00  INFO 19012 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-18T08:11:45.258+07:00  INFO 19012 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 895 ms
+2026-12-18T08:11:45.366+07:00  INFO 19012 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-18T08:11:45.400+07:00  INFO 19012 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-12-18T08:11:45.469+07:00  INFO 19012 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-18T08:11:45.744+07:00  INFO 19012 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-18T08:11:45.771+07:00  INFO 19012 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-18T08:11:45.867+07:00  INFO 19012 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@63de4fa
+2026-12-18T08:11:45.868+07:00  INFO 19012 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-18T08:11:46.523+07:00  INFO 19012 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-18T08:11:46.578+07:00  INFO 19012 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-18T08:11:46.788+07:00  INFO 19012 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-18T08:11:47.239+07:00  INFO 19012 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-18T08:11:47.245+07:00  INFO 19012 --- [           main] com.clinicq.ClinicQApplication           : Started ClinicQApplication in 3.192 seconds (process running for 3.437)
+2026-12-18T08:12:13.062+07:00  INFO 19012 --- [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-18T08:12:13.062+07:00  INFO 19012 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-18T08:12:13.063+07:00  INFO 19012 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms

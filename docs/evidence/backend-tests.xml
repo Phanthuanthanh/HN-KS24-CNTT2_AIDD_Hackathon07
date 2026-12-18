@@ -1,30 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.clinicq.service.AppointmentServiceTest" tests="26" skipped="0" failures="0" errors="0" timestamp="2026-12-18T01:04:48.456Z" hostname="MSI" time="0.143">
+<testsuite name="com.clinicq.service.AppointmentServiceTest" tests="26" skipped="0" failures="0" errors="0" timestamp="2026-12-18T01:11:15" hostname="MSI" time="0.282">
   <properties/>
-  <testcase name="[1] raw=24:00" classname="com.clinicq.service.AppointmentServiceTest" time="0.066"/>
-  <testcase name="[2] raw=08:60" classname="com.clinicq.service.AppointmentServiceTest" time="0.001"/>
+  <testcase name="[1] raw=24:00" classname="com.clinicq.service.AppointmentServiceTest" time="0.094"/>
+  <testcase name="[2] raw=08:60" classname="com.clinicq.service.AppointmentServiceTest" time="0.002"/>
   <testcase name="[3] raw=8:00" classname="com.clinicq.service.AppointmentServiceTest" time="0.001"/>
   <testcase name="[4] raw=08:00:00" classname="com.clinicq.service.AppointmentServiceTest" time="0.001"/>
   <testcase name="[5] raw= 08:00" classname="com.clinicq.service.AppointmentServiceTest" time="0.001"/>
-  <testcase name="[1] amount=230000, percent=15, expected=35000" classname="com.clinicq.service.AppointmentServiceTest" time="0.002"/>
-  <testcase name="[2] amount=215000, percent=15, expected=32000" classname="com.clinicq.service.AppointmentServiceTest" time="0.001"/>
+  <testcase name="[1] amount=230000, percent=15, expected=35000" classname="com.clinicq.service.AppointmentServiceTest" time="0.003"/>
+  <testcase name="[2] amount=215000, percent=15, expected=32000" classname="com.clinicq.service.AppointmentServiceTest" time="0.034"/>
   <testcase name="[3] amount=335000, percent=10, expected=34000" classname="com.clinicq.service.AppointmentServiceTest" time="0.002"/>
-  <testcase name="[4] amount=322500, percent=10, expected=32000" classname="com.clinicq.service.AppointmentServiceTest" time="0.001"/>
-  <testcase name="[5] amount=320000, percent=30, expected=96000" classname="com.clinicq.service.AppointmentServiceTest" time="0.001"/>
+  <testcase name="[4] amount=322500, percent=10, expected=32000" classname="com.clinicq.service.AppointmentServiceTest" time="0.002"/>
+  <testcase name="[5] amount=320000, percent=30, expected=96000" classname="com.clinicq.service.AppointmentServiceTest" time="0.003"/>
   <testcase name="[6] amount=999, percent=0, expected=0" classname="com.clinicq.service.AppointmentServiceTest" time="0.001"/>
-  <testcase name="[1] raw=2026-02-29" classname="com.clinicq.service.AppointmentServiceTest" time="0.002"/>
-  <testcase name="[2] raw=2026-02-30" classname="com.clinicq.service.AppointmentServiceTest" time="0.0"/>
-  <testcase name="[3] raw=2026-13-01" classname="com.clinicq.service.AppointmentServiceTest" time="0.0"/>
-  <testcase name="[4] raw=2026-1-01" classname="com.clinicq.service.AppointmentServiceTest" time="0.0"/>
-  <testcase name="[5] raw= 2026-12-23" classname="com.clinicq.service.AppointmentServiceTest" time="0.0"/>
+  <testcase name="[1] raw=2026-02-29" classname="com.clinicq.service.AppointmentServiceTest" time="0.003"/>
+  <testcase name="[2] raw=2026-02-30" classname="com.clinicq.service.AppointmentServiceTest" time="0.001"/>
+  <testcase name="[3] raw=2026-13-01" classname="com.clinicq.service.AppointmentServiceTest" time="0.001"/>
+  <testcase name="[4] raw=2026-1-01" classname="com.clinicq.service.AppointmentServiceTest" time="0.001"/>
+  <testcase name="[5] raw= 2026-12-23" classname="com.clinicq.service.AppointmentServiceTest" time="0.001"/>
   <testcase name="[6] raw=2026-12-23T00:00" classname="com.clinicq.service.AppointmentServiceTest" time="0.001"/>
-  <testcase name="[1] raw=12:00" classname="com.clinicq.service.AppointmentServiceTest" time="0.001"/>
-  <testcase name="[2] raw=13:00" classname="com.clinicq.service.AppointmentServiceTest" time="0.0"/>
+  <testcase name="[1] raw=12:00" classname="com.clinicq.service.AppointmentServiceTest" time="0.002"/>
+  <testcase name="[2] raw=13:00" classname="com.clinicq.service.AppointmentServiceTest" time="0.001"/>
   <testcase name="[3] raw=09:15" classname="com.clinicq.service.AppointmentServiceTest" time="0.001"/>
   <testcase name="[4] raw=17:00" classname="com.clinicq.service.AppointmentServiceTest" time="0.0"/>
   <testcase name="[5] raw=07:30" classname="com.clinicq.service.AppointmentServiceTest" time="0.001"/>
-  <testcase name="[1] raw=08:00" classname="com.clinicq.service.AppointmentServiceTest" time="0.001"/>
-  <testcase name="[2] raw=11:30" classname="com.clinicq.service.AppointmentServiceTest" time="0.0"/>
+  <testcase name="[1] raw=08:00" classname="com.clinicq.service.AppointmentServiceTest" time="0.002"/>
+  <testcase name="[2] raw=11:30" classname="com.clinicq.service.AppointmentServiceTest" time="0.001"/>
   <testcase name="[3] raw=13:30" classname="com.clinicq.service.AppointmentServiceTest" time="0.001"/>
   <testcase name="[4] raw=16:30" classname="com.clinicq.service.AppointmentServiceTest" time="0.001"/>
   <system-out><![CDATA[]]></system-out>
