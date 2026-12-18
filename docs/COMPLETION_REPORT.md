@@ -34,6 +34,6 @@
 
 ## Phần người nộp cần bổ sung
 
-Repository dự kiến mang tên `HN-KS24-CNTT2_AIDD_Hackathon01`. Chưa cấu hình GitHub remote và chưa nộp liên kết lên hệ thống thi. Phiên triển khai dùng Codex. Yêu cầu sử dụng Antigravity IDE chưa được xác nhận.
+[HN-KS24-CNTT2_AIDD_Hackathon07](https://github.com/Phanthuanthanh/HN-KS24-CNTT2_AIDD_Hackathon07) là kho mã của dự án. Phiên triển khai dùng Codex. Yêu cầu sử dụng Antigravity IDE chưa được xác nhận.
 
 Máy hiện có JDK17 và JDK25; build được chạy bằng JDK17. MySQL3306 không bị thay đổi. Phiên kiểm tra dùng MySQL3307 riêng và kết nối bằng biến môi trường của backend; `.env` cá nhân vẫn không đưa vào Git.

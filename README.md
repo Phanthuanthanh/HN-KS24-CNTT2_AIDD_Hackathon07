@@ -75,4 +75,4 @@ Trong phiên triển khai đã dùng MySQL 8.0.45 riêng tại `../tmp/mysql-dat
 
 Đến trễ quá 15 phút: 409, vẫn BOOKED, không thu phí, lễ tân thực hiện đổi lịch. Dữ liệu mẫu có số lần đổi cũ nhưng không có chi tiết; ứng dụng chỉ hiển thị lịch sử được lưu thật.
 
-Repository dự kiến mang tên `HN-KS24-CNTT2_AIDD_Hackathon01`. Chưa cấu hình GitHub remote và chưa nộp liên kết lên hệ thống thi. Gốc Git là thư mục `starter-kit`, bao gồm `submission.md` và `sample-agent.diff`.
+[HN-KS24-CNTT2_AIDD_Hackathon07](https://github.com/Phanthuanthanh/HN-KS24-CNTT2_AIDD_Hackathon07) là kho mã của dự án. Gốc Git là thư mục `starter-kit`, bao gồm `submission.md` và `sample-agent.diff`.
