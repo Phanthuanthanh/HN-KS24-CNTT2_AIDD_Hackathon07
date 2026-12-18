@@ -14,13 +14,19 @@ export async function fetchDoctors() {
   return parseResponse(await fetch("/api/doctors"));
 }
 
-export async function fetchAppointments({ status = "", patient = "", specialty = "" } = {}) {
+export async function fetchAppointments({
+  status = "",
+  patient = "",
+  specialty = "",
+} = {}) {
   const params = new URLSearchParams();
   if (specialty) params.set("specialty", specialty);
   if (status) params.set("status", status);
   if (patient) params.set("patient", patient);
   const query = params.toString();
-  return parseResponse(await fetch(`/api/appointments${query ? `?${query}` : ""}`));
+  return parseResponse(
+    await fetch(`/api/appointments${query ? `?${query}` : ""}`),
+  );
 }
 
 export async function createAppointment(payload) {
@@ -29,12 +35,19 @@ export async function createAppointment(payload) {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(payload),
-    })
+    }),
   );
 }
 
-export const fetchDetail = (id) => fetch(`/api/appointments/${id}`).then(parseResponse);
-export const fetchReport = (from, to) => fetch(`/api/reports/doctors?${new URLSearchParams({from, to})}`).then(parseResponse);
-export const updateAppointment = (id, action, payload) => fetch(`/api/appointments/${id}/${action}`, {
-  method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(payload)
-}).then(parseResponse);
+export const fetchDetail = (id) =>
+  fetch(`/api/appointments/${id}`).then(parseResponse);
+export const fetchReport = (from, to) =>
+  fetch(`/api/reports/doctors?${new URLSearchParams({ from, to })}`).then(
+    parseResponse,
+  );
+export const updateAppointment = (id, action, payload) =>
+  fetch(`/api/appointments/${id}/${action}`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  }).then(parseResponse);

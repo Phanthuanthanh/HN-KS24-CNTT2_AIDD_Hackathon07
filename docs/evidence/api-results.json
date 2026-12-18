@@ -1,0 +1,2365 @@
+{
+  "httpRequests": 82,
+  "concurrentBookingStatuses": [
+    201,
+    409
+  ],
+  "results": [
+    {
+      "method": "GET",
+      "path": "/api/appointments?patient=nguyen",
+      "input": null,
+      "status": 200,
+      "response": {
+        "appointments": [
+          {
+            "id": 1,
+            "doctor": {
+              "id": 1,
+              "name": "Nguyen Thi Lan",
+              "specialty": "GENERAL",
+              "consultationFee": 150000
+            },
+            "patientName": "Nguyen Van An",
+            "appointmentDate": "2026-12-23",
+            "startTime": "08:00",
+            "consultationFee": 150000,
+            "status": "BOOKED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": null,
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          },
+          {
+            "id": 8,
+            "doctor": {
+              "id": 6,
+              "name": "Vo Ngoc Anh",
+              "specialty": "DERMATOLOGY",
+              "consultationFee": 320000
+            },
+            "patientName": "Nguyen Thu Ha",
+            "appointmentDate": "2026-12-28",
+            "startTime": "15:00",
+            "consultationFee": 320000,
+            "status": "BOOKED",
+            "rescheduleCount": 2,
+            "rescheduleFee": 48000,
+            "arrivalTime": null,
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          },
+          {
+            "id": 19,
+            "doctor": {
+              "id": 3,
+              "name": "Le Minh Tuan",
+              "specialty": "PEDIATRICS",
+              "consultationFee": 200000
+            },
+            "patientName": "Nguyen Duc Long",
+            "appointmentDate": "2026-12-22",
+            "startTime": "09:30",
+            "consultationFee": 200000,
+            "status": "COMPLETED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": "09:20",
+            "serviceFee": 50000,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 250000,
+            "completedDate": "2026-12-22"
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/appointments?patient=%20Nguyen",
+      "input": null,
+      "status": 200,
+      "response": {
+        "appointments": [
+          {
+            "id": 1,
+            "doctor": {
+              "id": 1,
+              "name": "Nguyen Thi Lan",
+              "specialty": "GENERAL",
+              "consultationFee": 150000
+            },
+            "patientName": "Nguyen Van An",
+            "appointmentDate": "2026-12-23",
+            "startTime": "08:00",
+            "consultationFee": 150000,
+            "status": "BOOKED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": null,
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          },
+          {
+            "id": 8,
+            "doctor": {
+              "id": 6,
+              "name": "Vo Ngoc Anh",
+              "specialty": "DERMATOLOGY",
+              "consultationFee": 320000
+            },
+            "patientName": "Nguyen Thu Ha",
+            "appointmentDate": "2026-12-28",
+            "startTime": "15:00",
+            "consultationFee": 320000,
+            "status": "BOOKED",
+            "rescheduleCount": 2,
+            "rescheduleFee": 48000,
+            "arrivalTime": null,
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          },
+          {
+            "id": 19,
+            "doctor": {
+              "id": 3,
+              "name": "Le Minh Tuan",
+              "specialty": "PEDIATRICS",
+              "consultationFee": 200000
+            },
+            "patientName": "Nguyen Duc Long",
+            "appointmentDate": "2026-12-22",
+            "startTime": "09:30",
+            "consultationFee": 200000,
+            "status": "COMPLETED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": "09:20",
+            "serviceFee": 50000,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 250000,
+            "completedDate": "2026-12-22"
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/appointments?patient=NGUYEN%20",
+      "input": null,
+      "status": 200,
+      "response": {
+        "appointments": [
+          {
+            "id": 1,
+            "doctor": {
+              "id": 1,
+              "name": "Nguyen Thi Lan",
+              "specialty": "GENERAL",
+              "consultationFee": 150000
+            },
+            "patientName": "Nguyen Van An",
+            "appointmentDate": "2026-12-23",
+            "startTime": "08:00",
+            "consultationFee": 150000,
+            "status": "BOOKED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": null,
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          },
+          {
+            "id": 8,
+            "doctor": {
+              "id": 6,
+              "name": "Vo Ngoc Anh",
+              "specialty": "DERMATOLOGY",
+              "consultationFee": 320000
+            },
+            "patientName": "Nguyen Thu Ha",
+            "appointmentDate": "2026-12-28",
+            "startTime": "15:00",
+            "consultationFee": 320000,
+            "status": "BOOKED",
+            "rescheduleCount": 2,
+            "rescheduleFee": 48000,
+            "arrivalTime": null,
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          },
+          {
+            "id": 19,
+            "doctor": {
+              "id": 3,
+              "name": "Le Minh Tuan",
+              "specialty": "PEDIATRICS",
+              "consultationFee": 200000
+            },
+            "patientName": "Nguyen Duc Long",
+            "appointmentDate": "2026-12-22",
+            "startTime": "09:30",
+            "consultationFee": 200000,
+            "status": "COMPLETED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": "09:20",
+            "serviceFee": 50000,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 250000,
+            "completedDate": "2026-12-22"
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/appointments?patient=%20%20",
+      "input": null,
+      "status": 200,
+      "response": {
+        "appointments": [
+          {
+            "id": 1,
+            "doctor": {
+              "id": 1,
+              "name": "Nguyen Thi Lan",
+              "specialty": "GENERAL",
+              "consultationFee": 150000
+            },
+            "patientName": "Nguyen Van An",
+            "appointmentDate": "2026-12-23",
+            "startTime": "08:00",
+            "consultationFee": 150000,
+            "status": "BOOKED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": null,
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          },
+          {
+            "id": 2,
+            "doctor": {
+              "id": 2,
+              "name": "Tran Van Hung",
+              "specialty": "GENERAL",
+              "consultationFee": 185000
+            },
+            "patientName": "Tran Thi Bich",
+            "appointmentDate": "2026-12-23",
+            "startTime": "09:00",
+            "consultationFee": 185000,
+            "status": "BOOKED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": null,
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          },
+          {
+            "id": 3,
+            "doctor": {
+              "id": 3,
+              "name": "Le Minh Tuan",
+              "specialty": "PEDIATRICS",
+              "consultationFee": 200000
+            },
+            "patientName": "Le Hoang Nam",
+            "appointmentDate": "2026-12-23",
+            "startTime": "08:30",
+            "consultationFee": 200000,
+            "status": "CHECKED_IN",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": "08:20",
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          },
+          {
+            "id": 4,
+            "doctor": {
+              "id": 4,
+              "name": "Pham Thu Trang",
+              "specialty": "PEDIATRICS",
+              "consultationFee": 230000
+            },
+            "patientName": "Pham Minh Chau",
+            "appointmentDate": "2026-12-24",
+            "startTime": "09:00",
+            "consultationFee": 230000,
+            "status": "BOOKED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": null,
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          },
+          {
+            "id": 5,
+            "doctor": {
+              "id": 4,
+              "name": "Pham Thu Trang",
+              "specialty": "PEDIATRICS",
+              "consultationFee": 230000
+            },
+            "patientName": "Do Thanh Tam",
+            "appointmentDate": "2026-12-26",
+            "startTime": "10:00",
+            "consultationFee": 230000,
+            "status": "BOOKED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": null,
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          },
+          {
+            "id": 6,
+            "doctor": {
+              "id": 5,
+              "name": "Hoang Duc Minh",
+              "specialty": "DERMATOLOGY",
+              "consultationFee": 250000
+            },
+            "patientName": "Vu Ngoc Mai",
+            "appointmentDate": "2026-12-25",
+            "startTime": "14:00",
+            "consultationFee": 250000,
+            "status": "BOOKED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": null,
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          },
+          {
+            "id": 7,
+            "doctor": {
+              "id": 5,
+              "name": "Hoang Duc Minh",
+              "specialty": "DERMATOLOGY",
+              "consultationFee": 250000
+            },
+            "patientName": "Bui Quang Huy",
+            "appointmentDate": "2026-12-27",
+            "startTime": "14:00",
+            "consultationFee": 250000,
+            "status": "CANCELLED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": null,
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          },
+          {
+            "id": 8,
+            "doctor": {
+              "id": 6,
+              "name": "Vo Ngoc Anh",
+              "specialty": "DERMATOLOGY",
+              "consultationFee": 320000
+            },
+            "patientName": "Nguyen Thu Ha",
+            "appointmentDate": "2026-12-28",
+            "startTime": "15:00",
+            "consultationFee": 320000,
+            "status": "BOOKED",
+            "rescheduleCount": 2,
+            "rescheduleFee": 48000,
+            "arrivalTime": null,
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          },
+          {
+            "id": 9,
+            "doctor": {
+              "id": 2,
+              "name": "Tran Van Hung",
+              "specialty": "GENERAL",
+              "consultationFee": 185000
+            },
+            "patientName": "Hoang Gia Bao",
+            "appointmentDate": "2026-12-23",
+            "startTime": "13:30",
+            "consultationFee": 185000,
+            "status": "CHECKED_IN",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": "13:25",
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          },
+          {
+            "id": 10,
+            "doctor": {
+              "id": 1,
+              "name": "Nguyen Thi Lan",
+              "specialty": "GENERAL",
+              "consultationFee": 150000
+            },
+            "patientName": "Dang Thu Thao",
+            "appointmentDate": "2026-12-20",
+            "startTime": "09:00",
+            "consultationFee": 150000,
+            "status": "BOOKED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": null,
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          },
+          {
+            "id": 11,
+            "doctor": {
+              "id": 3,
+              "name": "Le Minh Tuan",
+              "specialty": "PEDIATRICS",
+              "consultationFee": 200000
+            },
+            "patientName": "Ngo Minh Khoa",
+            "appointmentDate": "2026-12-29",
+            "startTime": "08:00",
+            "consultationFee": 200000,
+            "status": "BOOKED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": null,
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          },
+          {
+            "id": 12,
+            "doctor": {
+              "id": 1,
+              "name": "Nguyen Thi Lan",
+              "specialty": "GENERAL",
+              "consultationFee": 150000
+            },
+            "patientName": "Ly Thanh Tung",
+            "appointmentDate": "2026-12-23",
+            "startTime": "10:30",
+            "consultationFee": 150000,
+            "status": "BOOKED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": null,
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          },
+          {
+            "id": 13,
+            "doctor": {
+              "id": 5,
+              "name": "Hoang Duc Minh",
+              "specialty": "DERMATOLOGY",
+              "consultationFee": 250000
+            },
+            "patientName": "Phan Thi Hoa",
+            "appointmentDate": "2026-12-10",
+            "startTime": "09:00",
+            "consultationFee": 250000,
+            "status": "COMPLETED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": "08:50",
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 250000,
+            "completedDate": "2026-12-10"
+          },
+          {
+            "id": 14,
+            "doctor": {
+              "id": 2,
+              "name": "Tran Van Hung",
+              "specialty": "GENERAL",
+              "consultationFee": 185000
+            },
+            "patientName": "Trinh Van Duc",
+            "appointmentDate": "2026-12-12",
+            "startTime": "10:00",
+            "consultationFee": 185000,
+            "status": "COMPLETED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": "09:55",
+            "serviceFee": 120000,
+            "discountCode": "HEALTH10",
+            "discountAmount": 31000,
+            "totalAmount": 274000,
+            "completedDate": "2026-12-12"
+          },
+          {
+            "id": 15,
+            "doctor": {
+              "id": 3,
+              "name": "Le Minh Tuan",
+              "specialty": "PEDIATRICS",
+              "consultationFee": 200000
+            },
+            "patientName": "Mai Anh Thu",
+            "appointmentDate": "2026-12-15",
+            "startTime": "08:30",
+            "consultationFee": 200000,
+            "status": "CANCELLED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": null,
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          },
+          {
+            "id": 16,
+            "doctor": {
+              "id": 4,
+              "name": "Pham Thu Trang",
+              "specialty": "PEDIATRICS",
+              "consultationFee": 230000
+            },
+            "patientName": "Cao Bao Ngoc",
+            "appointmentDate": "2026-12-16",
+            "startTime": "14:30",
+            "consultationFee": 230000,
+            "status": "COMPLETED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": "14:30",
+            "serviceFee": 400000,
+            "discountCode": "HEALTH10",
+            "discountAmount": 50000,
+            "totalAmount": 580000,
+            "completedDate": "2026-12-16"
+          },
+          {
+            "id": 17,
+            "doctor": {
+              "id": 6,
+              "name": "Vo Ngoc Anh",
+              "specialty": "DERMATOLOGY",
+              "consultationFee": 320000
+            },
+            "patientName": "Kieu Minh Duc",
+            "appointmentDate": "2026-12-18",
+            "startTime": "15:30",
+            "consultationFee": 320000,
+            "status": "COMPLETED",
+            "rescheduleCount": 1,
+            "rescheduleFee": 48000,
+            "arrivalTime": "15:20",
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 368000,
+            "completedDate": "2026-12-18"
+          },
+          {
+            "id": 18,
+            "doctor": {
+              "id": 1,
+              "name": "Nguyen Thi Lan",
+              "specialty": "GENERAL",
+              "consultationFee": 150000
+            },
+            "patientName": "Ta Thi Nhung",
+            "appointmentDate": "2026-12-19",
+            "startTime": "08:00",
+            "consultationFee": 150000,
+            "status": "CANCELLED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": null,
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          },
+          {
+            "id": 19,
+            "doctor": {
+              "id": 3,
+              "name": "Le Minh Tuan",
+              "specialty": "PEDIATRICS",
+              "consultationFee": 200000
+            },
+            "patientName": "Nguyen Duc Long",
+            "appointmentDate": "2026-12-22",
+            "startTime": "09:30",
+            "consultationFee": 200000,
+            "status": "COMPLETED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": "09:20",
+            "serviceFee": 50000,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 250000,
+            "completedDate": "2026-12-22"
+          },
+          {
+            "id": 20,
+            "doctor": {
+              "id": 6,
+              "name": "Vo Ngoc Anh",
+              "specialty": "DERMATOLOGY",
+              "consultationFee": 320000
+            },
+            "patientName": "Lam Gia Han",
+            "appointmentDate": "2026-12-23",
+            "startTime": "16:00",
+            "consultationFee": 320000,
+            "status": "BOOKED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": null,
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          },
+          {
+            "id": 21,
+            "doctor": {
+              "id": 4,
+              "name": "Pham Thu Trang",
+              "specialty": "PEDIATRICS",
+              "consultationFee": 230000
+            },
+            "patientName": "Tran Quoc Viet",
+            "appointmentDate": "2026-12-30",
+            "startTime": "13:30",
+            "consultationFee": 230000,
+            "status": "BOOKED",
+            "rescheduleCount": 1,
+            "rescheduleFee": 35000,
+            "arrivalTime": null,
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          },
+          {
+            "id": 22,
+            "doctor": {
+              "id": 2,
+              "name": "Tran Van Hung",
+              "specialty": "GENERAL",
+              "consultationFee": 185000
+            },
+            "patientName": "Duong My Linh",
+            "appointmentDate": "2026-12-05",
+            "startTime": "11:00",
+            "consultationFee": 185000,
+            "status": "COMPLETED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": "10:50",
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 185000,
+            "completedDate": "2026-12-05"
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/appointments?patient=nguyen&status=BOOKED&specialty=GENERAL",
+      "input": null,
+      "status": 200,
+      "response": {
+        "appointments": [
+          {
+            "id": 1,
+            "doctor": {
+              "id": 1,
+              "name": "Nguyen Thi Lan",
+              "specialty": "GENERAL",
+              "consultationFee": 150000
+            },
+            "patientName": "Nguyen Van An",
+            "appointmentDate": "2026-12-23",
+            "startTime": "08:00",
+            "consultationFee": 150000,
+            "status": "BOOKED",
+            "rescheduleCount": 0,
+            "rescheduleFee": 0,
+            "arrivalTime": null,
+            "serviceFee": 0,
+            "discountCode": null,
+            "discountAmount": 0,
+            "totalAmount": 0,
+            "completedDate": null
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/appointments?specialty=INVALID",
+      "input": null,
+      "status": 400,
+      "response": {
+        "error": "Invalid specialty filter"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/appointments?status=INVALID",
+      "input": null,
+      "status": 400,
+      "response": {
+        "error": "Invalid status filter"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/1/check-in",
+      "input": {
+        "arrivalTime": "07:55"
+      },
+      "status": 200,
+      "response": {
+        "appointment": {
+          "id": 1,
+          "doctor": {
+            "id": 1,
+            "name": "Nguyen Thi Lan",
+            "specialty": "GENERAL",
+            "consultationFee": 150000
+          },
+          "patientName": "Nguyen Van An",
+          "appointmentDate": "2026-12-23",
+          "startTime": "08:00",
+          "consultationFee": 150000,
+          "status": "CHECKED_IN",
+          "rescheduleCount": 0,
+          "rescheduleFee": 0,
+          "arrivalTime": "07:55",
+          "serviceFee": 0,
+          "discountCode": null,
+          "discountAmount": 0,
+          "totalAmount": 0,
+          "completedDate": null
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/2/check-in",
+      "input": {
+        "arrivalTime": "09:15"
+      },
+      "status": 200,
+      "response": {
+        "appointment": {
+          "id": 2,
+          "doctor": {
+            "id": 2,
+            "name": "Tran Van Hung",
+            "specialty": "GENERAL",
+            "consultationFee": 185000
+          },
+          "patientName": "Tran Thi Bich",
+          "appointmentDate": "2026-12-23",
+          "startTime": "09:00",
+          "consultationFee": 185000,
+          "status": "CHECKED_IN",
+          "rescheduleCount": 0,
+          "rescheduleFee": 0,
+          "arrivalTime": "09:15",
+          "serviceFee": 0,
+          "discountCode": null,
+          "discountAmount": 0,
+          "totalAmount": 0,
+          "completedDate": null
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/12/check-in",
+      "input": {
+        "arrivalTime": "10:45"
+      },
+      "status": 200,
+      "response": {
+        "appointment": {
+          "id": 12,
+          "doctor": {
+            "id": 1,
+            "name": "Nguyen Thi Lan",
+            "specialty": "GENERAL",
+            "consultationFee": 150000
+          },
+          "patientName": "Ly Thanh Tung",
+          "appointmentDate": "2026-12-23",
+          "startTime": "10:30",
+          "consultationFee": 150000,
+          "status": "CHECKED_IN",
+          "rescheduleCount": 0,
+          "rescheduleFee": 0,
+          "arrivalTime": "10:45",
+          "serviceFee": 0,
+          "discountCode": null,
+          "discountAmount": 0,
+          "totalAmount": 0,
+          "completedDate": null
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/1/check-in",
+      "input": {
+        "arrivalTime": "08:00"
+      },
+      "status": 409,
+      "response": {
+        "error": "Only BOOKED appointments are allowed"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/4/check-in",
+      "input": {
+        "arrivalTime": "08:00"
+      },
+      "status": 409,
+      "response": {
+        "error": "Check-in is only allowed on the appointment date"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/99999/check-in",
+      "input": {
+        "arrivalTime": "08:00"
+      },
+      "status": 404,
+      "response": {
+        "error": "Appointment not found"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/1/check-in",
+      "input": null,
+      "status": 400,
+      "response": {
+        "error": "arrivalTime must be a valid HH:mm time"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/1/check-in",
+      "input": {},
+      "status": 400,
+      "response": {
+        "error": "arrivalTime must be a valid HH:mm time"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/1/check-in",
+      "input": {
+        "arrivalTime": "24:00"
+      },
+      "status": 400,
+      "response": {
+        "error": "arrivalTime is not a valid time"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/1/check-in",
+      "input": {
+        "arrivalTime": "09:60"
+      },
+      "status": 400,
+      "response": {
+        "error": "arrivalTime is not a valid time"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/1/check-in",
+      "input": {
+        "arrivalTime": "9:00"
+      },
+      "status": 400,
+      "response": {
+        "error": "arrivalTime must be a valid HH:mm time"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/1/check-in",
+      "input": {
+        "arrivalTime": "08:00:00"
+      },
+      "status": 400,
+      "response": {
+        "error": "arrivalTime must be a valid HH:mm time"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/12/check-in",
+      "input": {
+        "arrivalTime": "10:50"
+      },
+      "status": 409,
+      "response": {
+        "error": "Arrival is over 15 minutes late. Please reschedule; no check-in fee charged."
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/appointments/12",
+      "input": null,
+      "status": 200,
+      "response": {
+        "history": [],
+        "appointment": {
+          "id": 12,
+          "doctor": {
+            "id": 1,
+            "name": "Nguyen Thi Lan",
+            "specialty": "GENERAL",
+            "consultationFee": 150000
+          },
+          "patientName": "Ly Thanh Tung",
+          "appointmentDate": "2026-12-23",
+          "startTime": "10:30",
+          "consultationFee": 150000,
+          "status": "BOOKED",
+          "rescheduleCount": 0,
+          "rescheduleFee": 0,
+          "arrivalTime": null,
+          "serviceFee": 0,
+          "discountCode": null,
+          "discountAmount": 0,
+          "totalAmount": 0,
+          "completedDate": null
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/12/reschedule",
+      "input": {
+        "newDate": "2026-12-28",
+        "newStartTime": "09:30"
+      },
+      "status": 200,
+      "response": {
+        "fee": 45000,
+        "appointment": {
+          "id": 12,
+          "doctor": {
+            "id": 1,
+            "name": "Nguyen Thi Lan",
+            "specialty": "GENERAL",
+            "consultationFee": 150000
+          },
+          "patientName": "Ly Thanh Tung",
+          "appointmentDate": "2026-12-28",
+          "startTime": "09:30",
+          "consultationFee": 150000,
+          "status": "BOOKED",
+          "rescheduleCount": 1,
+          "rescheduleFee": 45000,
+          "arrivalTime": null,
+          "serviceFee": 0,
+          "discountCode": null,
+          "discountAmount": 0,
+          "totalAmount": 0,
+          "completedDate": null
+        },
+        "history": [
+          {
+            "id": 23,
+            "oldDate": "2026-12-23",
+            "oldStartTime": "10:30",
+            "newDate": "2026-12-28",
+            "newStartTime": "09:30",
+            "fee": 45000,
+            "createdAt": "2026-12-23"
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/5/reschedule",
+      "input": {
+        "newDate": "2026-12-28",
+        "newStartTime": "09:30"
+      },
+      "status": 200,
+      "response": {
+        "fee": 0,
+        "appointment": {
+          "id": 5,
+          "doctor": {
+            "id": 4,
+            "name": "Pham Thu Trang",
+            "specialty": "PEDIATRICS",
+            "consultationFee": 230000
+          },
+          "patientName": "Do Thanh Tam",
+          "appointmentDate": "2026-12-28",
+          "startTime": "09:30",
+          "consultationFee": 230000,
+          "status": "BOOKED",
+          "rescheduleCount": 1,
+          "rescheduleFee": 0,
+          "arrivalTime": null,
+          "serviceFee": 0,
+          "discountCode": null,
+          "discountAmount": 0,
+          "totalAmount": 0,
+          "completedDate": null
+        },
+        "history": [
+          {
+            "id": 24,
+            "oldDate": "2026-12-26",
+            "oldStartTime": "10:00",
+            "newDate": "2026-12-28",
+            "newStartTime": "09:30",
+            "fee": 0,
+            "createdAt": "2026-12-23"
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/4/reschedule",
+      "input": {
+        "newDate": "2026-12-28",
+        "newStartTime": "09:30"
+      },
+      "status": 200,
+      "response": {
+        "fee": 35000,
+        "appointment": {
+          "id": 4,
+          "doctor": {
+            "id": 4,
+            "name": "Pham Thu Trang",
+            "specialty": "PEDIATRICS",
+            "consultationFee": 230000
+          },
+          "patientName": "Pham Minh Chau",
+          "appointmentDate": "2026-12-28",
+          "startTime": "09:30",
+          "consultationFee": 230000,
+          "status": "BOOKED",
+          "rescheduleCount": 1,
+          "rescheduleFee": 35000,
+          "arrivalTime": null,
+          "serviceFee": 0,
+          "discountCode": null,
+          "discountAmount": 0,
+          "totalAmount": 0,
+          "completedDate": null
+        },
+        "history": [
+          {
+            "id": 25,
+            "oldDate": "2026-12-24",
+            "oldStartTime": "09:00",
+            "newDate": "2026-12-28",
+            "newStartTime": "09:30",
+            "fee": 35000,
+            "createdAt": "2026-12-23"
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/6/reschedule",
+      "input": {
+        "newDate": "2026-12-28",
+        "newStartTime": "09:30"
+      },
+      "status": 200,
+      "response": {
+        "fee": 38000,
+        "appointment": {
+          "id": 6,
+          "doctor": {
+            "id": 5,
+            "name": "Hoang Duc Minh",
+            "specialty": "DERMATOLOGY",
+            "consultationFee": 250000
+          },
+          "patientName": "Vu Ngoc Mai",
+          "appointmentDate": "2026-12-28",
+          "startTime": "09:30",
+          "consultationFee": 250000,
+          "status": "BOOKED",
+          "rescheduleCount": 1,
+          "rescheduleFee": 38000,
+          "arrivalTime": null,
+          "serviceFee": 0,
+          "discountCode": null,
+          "discountAmount": 0,
+          "totalAmount": 0,
+          "completedDate": null
+        },
+        "history": [
+          {
+            "id": 26,
+            "oldDate": "2026-12-25",
+            "oldStartTime": "14:00",
+            "newDate": "2026-12-28",
+            "newStartTime": "09:30",
+            "fee": 38000,
+            "createdAt": "2026-12-23"
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/1/reschedule",
+      "input": {
+        "newDate": "2026-12-28",
+        "newStartTime": "09:30"
+      },
+      "status": 200,
+      "response": {
+        "fee": 45000,
+        "appointment": {
+          "id": 1,
+          "doctor": {
+            "id": 1,
+            "name": "Nguyen Thi Lan",
+            "specialty": "GENERAL",
+            "consultationFee": 150000
+          },
+          "patientName": "Nguyen Van An",
+          "appointmentDate": "2026-12-28",
+          "startTime": "09:30",
+          "consultationFee": 150000,
+          "status": "BOOKED",
+          "rescheduleCount": 1,
+          "rescheduleFee": 45000,
+          "arrivalTime": null,
+          "serviceFee": 0,
+          "discountCode": null,
+          "discountAmount": 0,
+          "totalAmount": 0,
+          "completedDate": null
+        },
+        "history": [
+          {
+            "id": 27,
+            "oldDate": "2026-12-23",
+            "oldStartTime": "08:00",
+            "newDate": "2026-12-28",
+            "newStartTime": "09:30",
+            "fee": 45000,
+            "createdAt": "2026-12-23"
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/5/reschedule",
+      "input": {
+        "newDate": "2026-12-24",
+        "newStartTime": "09:00"
+      },
+      "status": 409,
+      "response": {
+        "error": "Doctor already has an appointment in this slot"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/6/reschedule",
+      "input": {
+        "newDate": "2026-12-27",
+        "newStartTime": "14:00"
+      },
+      "status": 200,
+      "response": {
+        "fee": 38000,
+        "appointment": {
+          "id": 6,
+          "doctor": {
+            "id": 5,
+            "name": "Hoang Duc Minh",
+            "specialty": "DERMATOLOGY",
+            "consultationFee": 250000
+          },
+          "patientName": "Vu Ngoc Mai",
+          "appointmentDate": "2026-12-27",
+          "startTime": "14:00",
+          "consultationFee": 250000,
+          "status": "BOOKED",
+          "rescheduleCount": 1,
+          "rescheduleFee": 38000,
+          "arrivalTime": null,
+          "serviceFee": 0,
+          "discountCode": null,
+          "discountAmount": 0,
+          "totalAmount": 0,
+          "completedDate": null
+        },
+        "history": [
+          {
+            "id": 28,
+            "oldDate": "2026-12-25",
+            "oldStartTime": "14:00",
+            "newDate": "2026-12-27",
+            "newStartTime": "14:00",
+            "fee": 38000,
+            "createdAt": "2026-12-23"
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/6/reschedule",
+      "input": {
+        "newDate": "2026-12-28",
+        "newStartTime": "14:00"
+      },
+      "status": 200,
+      "response": {
+        "fee": 0,
+        "appointment": {
+          "id": 6,
+          "doctor": {
+            "id": 5,
+            "name": "Hoang Duc Minh",
+            "specialty": "DERMATOLOGY",
+            "consultationFee": 250000
+          },
+          "patientName": "Vu Ngoc Mai",
+          "appointmentDate": "2026-12-28",
+          "startTime": "14:00",
+          "consultationFee": 250000,
+          "status": "BOOKED",
+          "rescheduleCount": 2,
+          "rescheduleFee": 38000,
+          "arrivalTime": null,
+          "serviceFee": 0,
+          "discountCode": null,
+          "discountAmount": 0,
+          "totalAmount": 0,
+          "completedDate": null
+        },
+        "history": [
+          {
+            "id": 28,
+            "oldDate": "2026-12-25",
+            "oldStartTime": "14:00",
+            "newDate": "2026-12-27",
+            "newStartTime": "14:00",
+            "fee": 38000,
+            "createdAt": "2026-12-23"
+          },
+          {
+            "id": 29,
+            "oldDate": "2026-12-27",
+            "oldStartTime": "14:00",
+            "newDate": "2026-12-28",
+            "newStartTime": "14:00",
+            "fee": 0,
+            "createdAt": "2026-12-23"
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/6/reschedule",
+      "input": {
+        "newDate": "2026-12-29",
+        "newStartTime": "14:00"
+      },
+      "status": 409,
+      "response": {
+        "error": "Maximum reschedule limit (2) reached"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/appointments/6",
+      "input": null,
+      "status": 200,
+      "response": {
+        "history": [
+          {
+            "id": 28,
+            "oldDate": "2026-12-25",
+            "oldStartTime": "14:00",
+            "newDate": "2026-12-27",
+            "newStartTime": "14:00",
+            "fee": 38000,
+            "createdAt": "2026-12-23"
+          },
+          {
+            "id": 29,
+            "oldDate": "2026-12-27",
+            "oldStartTime": "14:00",
+            "newDate": "2026-12-28",
+            "newStartTime": "14:00",
+            "fee": 0,
+            "createdAt": "2026-12-23"
+          }
+        ],
+        "appointment": {
+          "id": 6,
+          "doctor": {
+            "id": 5,
+            "name": "Hoang Duc Minh",
+            "specialty": "DERMATOLOGY",
+            "consultationFee": 250000
+          },
+          "patientName": "Vu Ngoc Mai",
+          "appointmentDate": "2026-12-28",
+          "startTime": "14:00",
+          "consultationFee": 250000,
+          "status": "BOOKED",
+          "rescheduleCount": 2,
+          "rescheduleFee": 38000,
+          "arrivalTime": null,
+          "serviceFee": 0,
+          "discountCode": null,
+          "discountAmount": 0,
+          "totalAmount": 0,
+          "completedDate": null
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/8/reschedule",
+      "input": {
+        "newDate": "2026-12-28",
+        "newStartTime": "09:30"
+      },
+      "status": 409,
+      "response": {
+        "error": "Maximum reschedule limit (2) reached"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/10/reschedule",
+      "input": {
+        "newDate": "2026-12-28",
+        "newStartTime": "09:30"
+      },
+      "status": 409,
+      "response": {
+        "error": "The appointment date has already passed"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/99999/reschedule",
+      "input": {
+        "newDate": "2026-12-28",
+        "newStartTime": "09:30"
+      },
+      "status": 404,
+      "response": {
+        "error": "Appointment not found"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/3/reschedule",
+      "input": {
+        "newDate": "2026-12-28",
+        "newStartTime": "09:30"
+      },
+      "status": 409,
+      "response": {
+        "error": "Only BOOKED appointments are allowed"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/7/reschedule",
+      "input": {
+        "newDate": "2026-12-28",
+        "newStartTime": "09:30"
+      },
+      "status": 409,
+      "response": {
+        "error": "Only BOOKED appointments are allowed"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/13/reschedule",
+      "input": {
+        "newDate": "2026-12-28",
+        "newStartTime": "09:30"
+      },
+      "status": 409,
+      "response": {
+        "error": "Only BOOKED appointments are allowed"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/11/reschedule",
+      "input": {
+        "newDate": "2026-12-23",
+        "newStartTime": "09:00"
+      },
+      "status": 400,
+      "response": {
+        "error": "newDate must be within tomorrow and 14 days after today"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/11/reschedule",
+      "input": {
+        "newDate": "2027-01-07",
+        "newStartTime": "09:00"
+      },
+      "status": 400,
+      "response": {
+        "error": "newDate must be within tomorrow and 14 days after today"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/11/reschedule",
+      "input": {
+        "newDate": "2026-02-30",
+        "newStartTime": "09:00"
+      },
+      "status": 400,
+      "response": {
+        "error": "newDate is not a valid calendar date"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/11/reschedule",
+      "input": {
+        "newDate": "2026-1-01",
+        "newStartTime": "09:00"
+      },
+      "status": 400,
+      "response": {
+        "error": "newDate must be a valid YYYY-MM-DD date"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/11/reschedule",
+      "input": {
+        "newDate": "2026-12-29",
+        "newStartTime": "08:00"
+      },
+      "status": 400,
+      "response": {
+        "error": "New date and time are unchanged"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/11/reschedule",
+      "input": {
+        "newDate": "2026-12-28",
+        "newStartTime": "12:00"
+      },
+      "status": 400,
+      "response": {
+        "error": "newStartTime must be a slot at :00 or :30, 08:00-11:30 or 13:30-16:30"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/11/reschedule",
+      "input": {
+        "newDate": "2026-12-28",
+        "newStartTime": "13:00"
+      },
+      "status": 400,
+      "response": {
+        "error": "newStartTime must be a slot at :00 or :30, 08:00-11:30 or 13:30-16:30"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/11/reschedule",
+      "input": {
+        "newDate": "2026-12-28",
+        "newStartTime": "09:15"
+      },
+      "status": 400,
+      "response": {
+        "error": "newStartTime must be a slot at :00 or :30, 08:00-11:30 or 13:30-16:30"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/11/reschedule",
+      "input": {
+        "newDate": "2026-12-28",
+        "newStartTime": "17:00"
+      },
+      "status": 400,
+      "response": {
+        "error": "newStartTime must be a slot at :00 or :30, 08:00-11:30 or 13:30-16:30"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/11/reschedule",
+      "input": {
+        "newDate": "2027-01-06",
+        "newStartTime": "16:30"
+      },
+      "status": 200,
+      "response": {
+        "fee": 0,
+        "appointment": {
+          "id": 11,
+          "doctor": {
+            "id": 3,
+            "name": "Le Minh Tuan",
+            "specialty": "PEDIATRICS",
+            "consultationFee": 200000
+          },
+          "patientName": "Ngo Minh Khoa",
+          "appointmentDate": "2027-01-06",
+          "startTime": "16:30",
+          "consultationFee": 200000,
+          "status": "BOOKED",
+          "rescheduleCount": 1,
+          "rescheduleFee": 0,
+          "arrivalTime": null,
+          "serviceFee": 0,
+          "discountCode": null,
+          "discountAmount": 0,
+          "totalAmount": 0,
+          "completedDate": null
+        },
+        "history": [
+          {
+            "id": 30,
+            "oldDate": "2026-12-29",
+            "oldStartTime": "08:00",
+            "newDate": "2027-01-06",
+            "newStartTime": "16:30",
+            "fee": 0,
+            "createdAt": "2026-12-23"
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/3/complete",
+      "input": {
+        "serviceFee": -1
+      },
+      "status": 400,
+      "response": {
+        "error": "serviceFee must be a non-negative integer VND amount"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/3/complete",
+      "input": {
+        "serviceFee": "100"
+      },
+      "status": 400,
+      "response": {
+        "error": "serviceFee must be a non-negative integer VND amount"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/3/complete",
+      "input": {
+        "serviceFee": 1.5
+      },
+      "status": 400,
+      "response": {
+        "error": "serviceFee must be a non-negative integer VND amount"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/3/complete",
+      "input": {
+        "serviceFee": true
+      },
+      "status": 400,
+      "response": {
+        "error": "serviceFee must be a non-negative integer VND amount"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/3/complete",
+      "input": {
+        "serviceFee": null
+      },
+      "status": 400,
+      "response": {
+        "error": "serviceFee must be a non-negative integer VND amount"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/3/complete",
+      "input": {
+        "discountCode": "health10"
+      },
+      "status": 400,
+      "response": {
+        "error": "Invalid discountCode; expected HEALTH10"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/3/complete",
+      "input": {
+        "discountCode": " HEALTH10"
+      },
+      "status": 400,
+      "response": {
+        "error": "Invalid discountCode; expected HEALTH10"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/3/complete",
+      "input": {
+        "discountCode": "VIP50"
+      },
+      "status": 400,
+      "response": {
+        "error": "Invalid discountCode; expected HEALTH10"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/3/complete",
+      "input": {
+        "discountCode": null
+      },
+      "status": 400,
+      "response": {
+        "error": "discountCode must be a string"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/3/complete",
+      "input": {
+        "serviceFee": 2147483647
+      },
+      "status": 400,
+      "response": {
+        "error": "totalAmount is too large"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/1/complete",
+      "input": {},
+      "status": 409,
+      "response": {
+        "error": "Only CHECKED_IN appointments are allowed"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/99999/complete",
+      "input": {},
+      "status": 404,
+      "response": {
+        "error": "Appointment not found"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/3/complete",
+      "input": {},
+      "status": 200,
+      "response": {
+        "appointment": {
+          "id": 3,
+          "doctor": {
+            "id": 3,
+            "name": "Le Minh Tuan",
+            "specialty": "PEDIATRICS",
+            "consultationFee": 200000
+          },
+          "patientName": "Le Hoang Nam",
+          "appointmentDate": "2026-12-23",
+          "startTime": "08:30",
+          "consultationFee": 200000,
+          "status": "COMPLETED",
+          "rescheduleCount": 0,
+          "rescheduleFee": 0,
+          "arrivalTime": "08:20",
+          "serviceFee": 0,
+          "discountCode": null,
+          "discountAmount": 0,
+          "totalAmount": 200000,
+          "completedDate": "2026-12-23"
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/3/check-in",
+      "input": {},
+      "status": 409,
+      "response": {
+        "error": "Only BOOKED appointments are allowed"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/3/reschedule",
+      "input": {},
+      "status": 409,
+      "response": {
+        "error": "Only BOOKED appointments are allowed"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/3/complete",
+      "input": {},
+      "status": 409,
+      "response": {
+        "error": "Only CHECKED_IN appointments are allowed"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/9/complete",
+      "input": {
+        "serviceFee": 150000,
+        "discountCode": "HEALTH10"
+      },
+      "status": 200,
+      "response": {
+        "appointment": {
+          "id": 9,
+          "doctor": {
+            "id": 2,
+            "name": "Tran Van Hung",
+            "specialty": "GENERAL",
+            "consultationFee": 185000
+          },
+          "patientName": "Hoang Gia Bao",
+          "appointmentDate": "2026-12-23",
+          "startTime": "13:30",
+          "consultationFee": 185000,
+          "status": "COMPLETED",
+          "rescheduleCount": 0,
+          "rescheduleFee": 0,
+          "arrivalTime": "13:25",
+          "serviceFee": 150000,
+          "discountCode": "HEALTH10",
+          "discountAmount": 34000,
+          "totalAmount": 301000,
+          "completedDate": "2026-12-23"
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/3/complete",
+      "input": {
+        "serviceFee": 400000,
+        "discountCode": "HEALTH10"
+      },
+      "status": 200,
+      "response": {
+        "appointment": {
+          "id": 3,
+          "doctor": {
+            "id": 3,
+            "name": "Le Minh Tuan",
+            "specialty": "PEDIATRICS",
+            "consultationFee": 200000
+          },
+          "patientName": "Le Hoang Nam",
+          "appointmentDate": "2026-12-23",
+          "startTime": "08:30",
+          "consultationFee": 200000,
+          "status": "COMPLETED",
+          "rescheduleCount": 0,
+          "rescheduleFee": 0,
+          "arrivalTime": "08:20",
+          "serviceFee": 400000,
+          "discountCode": "HEALTH10",
+          "discountAmount": 50000,
+          "totalAmount": 550000,
+          "completedDate": "2026-12-23"
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/9/complete",
+      "input": {
+        "serviceFee": 150000,
+        "discountCode": "HEALTH10"
+      },
+      "status": 200,
+      "response": {
+        "appointment": {
+          "id": 9,
+          "doctor": {
+            "id": 2,
+            "name": "Tran Van Hung",
+            "specialty": "GENERAL",
+            "consultationFee": 185000
+          },
+          "patientName": "Hoang Gia Bao",
+          "appointmentDate": "2026-12-23",
+          "startTime": "13:30",
+          "consultationFee": 185000,
+          "status": "COMPLETED",
+          "rescheduleCount": 0,
+          "rescheduleFee": 35000,
+          "arrivalTime": "13:25",
+          "serviceFee": 150000,
+          "discountCode": "HEALTH10",
+          "discountAmount": 34000,
+          "totalAmount": 336000,
+          "completedDate": "2026-12-23"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/doctors?from=2026-12-05&to=2026-12-22",
+      "input": null,
+      "status": 200,
+      "response": {
+        "doctors": [
+          {
+            "cancelledCount": 1,
+            "doctorName": "Nguyen Thi Lan",
+            "revenue": 0,
+            "completedCount": 0,
+            "doctorId": 1,
+            "specialty": "GENERAL"
+          },
+          {
+            "cancelledCount": 0,
+            "doctorName": "Tran Van Hung",
+            "revenue": 459000,
+            "completedCount": 2,
+            "doctorId": 2,
+            "specialty": "GENERAL"
+          },
+          {
+            "cancelledCount": 1,
+            "doctorName": "Le Minh Tuan",
+            "revenue": 250000,
+            "completedCount": 1,
+            "doctorId": 3,
+            "specialty": "PEDIATRICS"
+          },
+          {
+            "cancelledCount": 0,
+            "doctorName": "Pham Thu Trang",
+            "revenue": 580000,
+            "completedCount": 1,
+            "doctorId": 4,
+            "specialty": "PEDIATRICS"
+          },
+          {
+            "cancelledCount": 0,
+            "doctorName": "Hoang Duc Minh",
+            "revenue": 250000,
+            "completedCount": 1,
+            "doctorId": 5,
+            "specialty": "DERMATOLOGY"
+          },
+          {
+            "cancelledCount": 0,
+            "doctorName": "Vo Ngoc Anh",
+            "revenue": 368000,
+            "completedCount": 1,
+            "doctorId": 6,
+            "specialty": "DERMATOLOGY"
+          }
+        ],
+        "to": "2026-12-22",
+        "from": "2026-12-05"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/doctors?from=2027-01-01&to=2027-01-01",
+      "input": null,
+      "status": 200,
+      "response": {
+        "doctors": [
+          {
+            "cancelledCount": 0,
+            "doctorName": "Nguyen Thi Lan",
+            "revenue": 0,
+            "completedCount": 0,
+            "doctorId": 1,
+            "specialty": "GENERAL"
+          },
+          {
+            "cancelledCount": 0,
+            "doctorName": "Tran Van Hung",
+            "revenue": 0,
+            "completedCount": 0,
+            "doctorId": 2,
+            "specialty": "GENERAL"
+          },
+          {
+            "cancelledCount": 0,
+            "doctorName": "Le Minh Tuan",
+            "revenue": 0,
+            "completedCount": 0,
+            "doctorId": 3,
+            "specialty": "PEDIATRICS"
+          },
+          {
+            "cancelledCount": 0,
+            "doctorName": "Pham Thu Trang",
+            "revenue": 0,
+            "completedCount": 0,
+            "doctorId": 4,
+            "specialty": "PEDIATRICS"
+          },
+          {
+            "cancelledCount": 0,
+            "doctorName": "Hoang Duc Minh",
+            "revenue": 0,
+            "completedCount": 0,
+            "doctorId": 5,
+            "specialty": "DERMATOLOGY"
+          },
+          {
+            "cancelledCount": 0,
+            "doctorName": "Vo Ngoc Anh",
+            "revenue": 0,
+            "completedCount": 0,
+            "doctorId": 6,
+            "specialty": "DERMATOLOGY"
+          }
+        ],
+        "to": "2027-01-01",
+        "from": "2027-01-01"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/doctors?",
+      "input": null,
+      "status": 400,
+      "response": {
+        "error": "from must be a valid YYYY-MM-DD date"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/doctors?from=2026-12-01",
+      "input": null,
+      "status": 400,
+      "response": {
+        "error": "to must be a valid YYYY-MM-DD date"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/doctors?from=2026-02-30&to=2026-12-23",
+      "input": null,
+      "status": 400,
+      "response": {
+        "error": "from is not a valid calendar date"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/doctors?from=2026-12-24&to=2026-12-23",
+      "input": null,
+      "status": 400,
+      "response": {
+        "error": "from must not be after to"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/doctors?from=2026-12-05&to=2026-12-05",
+      "input": null,
+      "status": 200,
+      "response": {
+        "doctors": [
+          {
+            "cancelledCount": 0,
+            "doctorName": "Nguyen Thi Lan",
+            "revenue": 0,
+            "completedCount": 0,
+            "doctorId": 1,
+            "specialty": "GENERAL"
+          },
+          {
+            "cancelledCount": 0,
+            "doctorName": "Tran Van Hung",
+            "revenue": 185000,
+            "completedCount": 1,
+            "doctorId": 2,
+            "specialty": "GENERAL"
+          },
+          {
+            "cancelledCount": 0,
+            "doctorName": "Le Minh Tuan",
+            "revenue": 0,
+            "completedCount": 0,
+            "doctorId": 3,
+            "specialty": "PEDIATRICS"
+          },
+          {
+            "cancelledCount": 0,
+            "doctorName": "Pham Thu Trang",
+            "revenue": 0,
+            "completedCount": 0,
+            "doctorId": 4,
+            "specialty": "PEDIATRICS"
+          },
+          {
+            "cancelledCount": 0,
+            "doctorName": "Hoang Duc Minh",
+            "revenue": 0,
+            "completedCount": 0,
+            "doctorId": 5,
+            "specialty": "DERMATOLOGY"
+          },
+          {
+            "cancelledCount": 0,
+            "doctorName": "Vo Ngoc Anh",
+            "revenue": 0,
+            "completedCount": 0,
+            "doctorId": 6,
+            "specialty": "DERMATOLOGY"
+          }
+        ],
+        "to": "2026-12-05",
+        "from": "2026-12-05"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments",
+      "input": {
+        "doctorId": 1,
+        "patientName": "Regression patient",
+        "appointmentDate": "2026-12-28",
+        "startTime": "11:30"
+      },
+      "status": 201,
+      "response": {
+        "appointment": {
+          "id": 29,
+          "doctor": {
+            "id": 1,
+            "name": "Nguyen Thi Lan",
+            "specialty": "GENERAL",
+            "consultationFee": 150000
+          },
+          "patientName": "Regression patient",
+          "appointmentDate": "2026-12-28",
+          "startTime": "11:30",
+          "consultationFee": 150000,
+          "status": "BOOKED",
+          "rescheduleCount": 0,
+          "rescheduleFee": 0,
+          "arrivalTime": null,
+          "serviceFee": 0,
+          "discountCode": null,
+          "discountAmount": 0,
+          "totalAmount": 0,
+          "completedDate": null
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments",
+      "input": {
+        "doctorId": 1,
+        "patientName": "Regression patient",
+        "appointmentDate": "2026-12-28",
+        "startTime": "11:30"
+      },
+      "status": 409,
+      "response": {
+        "error": "Doctor already has an appointment in this slot"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments",
+      "input": {
+        "doctorId": 1,
+        "patientName": "Regression patient",
+        "appointmentDate": "2026-12-28",
+        "startTime": "12:00"
+      },
+      "status": 400,
+      "response": {
+        "error": "startTime must be a slot at :00 or :30, 08:00-11:30 or 13:30-16:30"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments",
+      "input": {
+        "doctorId": 1,
+        "patientName": "Regression patient",
+        "appointmentDate": "2026-12-28",
+        "startTime": "13:00"
+      },
+      "status": 400,
+      "response": {
+        "error": "startTime must be a slot at :00 or :30, 08:00-11:30 or 13:30-16:30"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments",
+      "input": {
+        "doctorId": 1,
+        "patientName": "Regression patient",
+        "appointmentDate": "2026-12-28",
+        "startTime": "09:15"
+      },
+      "status": 400,
+      "response": {
+        "error": "startTime must be a slot at :00 or :30, 08:00-11:30 or 13:30-16:30"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments",
+      "input": {
+        "doctorId": 1,
+        "patientName": "Regression patient",
+        "appointmentDate": "2026-12-28",
+        "startTime": "24:00"
+      },
+      "status": 400,
+      "response": {
+        "error": "startTime is not a valid time"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/9/complete",
+      "input": {
+        "serviceFee": 107500,
+        "discountCode": "HEALTH10"
+      },
+      "status": 200,
+      "response": {
+        "appointment": {
+          "id": 9,
+          "doctor": {
+            "id": 2,
+            "name": "Tran Van Hung",
+            "specialty": "GENERAL",
+            "consultationFee": 185000
+          },
+          "patientName": "Hoang Gia Bao",
+          "appointmentDate": "2026-12-23",
+          "startTime": "13:30",
+          "consultationFee": 215000,
+          "status": "COMPLETED",
+          "rescheduleCount": 0,
+          "rescheduleFee": 17000,
+          "arrivalTime": "13:25",
+          "serviceFee": 107500,
+          "discountCode": "HEALTH10",
+          "discountAmount": 32000,
+          "totalAmount": 307500,
+          "completedDate": "2026-12-23"
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/4/reschedule",
+      "input": {
+        "newDate": "2026-12-28",
+        "newStartTime": "09:30"
+      },
+      "status": 200,
+      "response": {
+        "fee": 35000,
+        "appointment": {
+          "id": 4,
+          "doctor": {
+            "id": 4,
+            "name": "Pham Thu Trang",
+            "specialty": "PEDIATRICS",
+            "consultationFee": 230000
+          },
+          "patientName": "Pham Minh Chau",
+          "appointmentDate": "2026-12-28",
+          "startTime": "09:30",
+          "consultationFee": 230000,
+          "status": "BOOKED",
+          "rescheduleCount": 1,
+          "rescheduleFee": 35000,
+          "arrivalTime": null,
+          "serviceFee": 0,
+          "discountCode": null,
+          "discountAmount": 0,
+          "totalAmount": 0,
+          "completedDate": null
+        },
+        "history": [
+          {
+            "id": 31,
+            "oldDate": "2026-12-24",
+            "oldStartTime": "09:00",
+            "newDate": "2026-12-28",
+            "newStartTime": "09:30",
+            "fee": 35000,
+            "createdAt": "2026-12-23"
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments/6/reschedule",
+      "input": {
+        "newDate": "2026-12-27",
+        "newStartTime": "14:00"
+      },
+      "status": 200,
+      "response": {
+        "fee": 38000,
+        "appointment": {
+          "id": 6,
+          "doctor": {
+            "id": 5,
+            "name": "Hoang Duc Minh",
+            "specialty": "DERMATOLOGY",
+            "consultationFee": 250000
+          },
+          "patientName": "Vu Ngoc Mai",
+          "appointmentDate": "2026-12-27",
+          "startTime": "14:00",
+          "consultationFee": 250000,
+          "status": "BOOKED",
+          "rescheduleCount": 1,
+          "rescheduleFee": 38000,
+          "arrivalTime": null,
+          "serviceFee": 0,
+          "discountCode": null,
+          "discountAmount": 0,
+          "totalAmount": 0,
+          "completedDate": null
+        },
+        "history": [
+          {
+            "id": 32,
+            "oldDate": "2026-12-25",
+            "oldStartTime": "14:00",
+            "newDate": "2026-12-27",
+            "newStartTime": "14:00",
+            "fee": 38000,
+            "createdAt": "2026-12-23"
+          }
+        ]
+      }
+    }
+  ]
+}

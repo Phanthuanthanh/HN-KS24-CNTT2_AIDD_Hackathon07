@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "errors": [],
+  "checks": [
+    "search",
+    "specialty",
+    "booking",
+    "check-in",
+    "completion",
+    "reschedule",
+    "persistent history reload",
+    "report",
+    "mobile layout"
+  ]
+}

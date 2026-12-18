@@ -1,0 +1,35 @@
+﻿{
+    "history":  [
+                    {
+                        "id":  10,
+                        "oldDate":  "2026-12-25",
+                        "oldStartTime":  "14:00",
+                        "newDate":  "2026-12-27",
+                        "newStartTime":  "14:00",
+                        "fee":  38000,
+                        "createdAt":  "2026-12-23"
+                    }
+                ],
+    "appointment":  {
+                        "id":  6,
+                        "doctor":  {
+                                       "id":  5,
+                                       "name":  "Hoang Duc Minh",
+                                       "specialty":  "DERMATOLOGY",
+                                       "consultationFee":  250000
+                                   },
+                        "patientName":  "Vu Ngoc Mai",
+                        "appointmentDate":  "2026-12-27",
+                        "startTime":  "14:00",
+                        "consultationFee":  250000,
+                        "status":  "BOOKED",
+                        "rescheduleCount":  1,
+                        "rescheduleFee":  38000,
+                        "arrivalTime":  null,
+                        "serviceFee":  0,
+                        "discountCode":  null,
+                        "discountAmount":  0,
+                        "totalAmount":  0,
+                        "completedDate":  null
+                    }
+}
