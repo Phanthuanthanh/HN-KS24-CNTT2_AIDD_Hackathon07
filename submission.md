@@ -159,7 +159,62 @@ Giữ nguyên sample-agent.diff, không áp dụng trực tiếp. Đúng ba lỗ
 
 Gốc Git là `starter-kit/`. Commit đầu giữ nguyên starter. Có các commit chuẩn bị, backend, frontend và kiểm chứng. `git diff 9ebe387 -- sample-agent.diff clinicq-booking/database/init.sql` rỗng: hai tệp không đổi.
 
-<!-- GIT_EVIDENCE -->
+Kết quả chụp tại commit `19e3465` trước commit lưu bản ghi này; commit sau chỉ bổ sung thống kê vào tài liệu. Kiểm tra status lần cuối sau commit bàn giao cũng rỗng.
+
+```text
+git log --oneline
+19e3465 docs: record successful original wrapper build and startup evidence
+3a801eb test: verify MySQL workflows and browser integration, document handover
+4f53bff feat: add reception workflows, history and reports to React
+6420eaf feat: implement validated appointment workflows and persistent history
+ee1324b docs: specify requirements, late arrival policy and verification plan
+9ebe387 chore: preserve unmodified starter kit
+
+git diff --stat 9ebe387 HEAD
+ .gitignore                                         |    5 +
+ AGENTS.md                                          |   16 +
+ README.md                                          |   76 +
+ .../main/java/com/clinicq/config/CorsConfig.java   |    2 +-
+ .../clinicq/controller/AppointmentController.java  |   23 +-
+ .../com/clinicq/controller/ReportController.java   |   14 +
+ .../main/java/com/clinicq/dto/CheckInRequest.java  |    3 +
+ .../java/com/clinicq/dto/RescheduleRequest.java    |    3 +
+ .../clinicq/exception/GlobalExceptionHandler.java  |    6 +
+ .../main/java/com/clinicq/model/RescheduleLog.java |   57 +
+ .../clinicq/repository/AppointmentRepository.java  |   11 +
+ .../com/clinicq/repository/DoctorRepository.java   |    9 +
+ .../repository/RescheduleLogRepository.java        |    9 +
+ .../com/clinicq/service/AppointmentService.java    |  137 +-
+ .../clinicq/service/AppointmentServiceTest.java    |   32 +
+ clinicq-booking/frontend/index.html                |    1 +
+ clinicq-booking/frontend/public/favicon.svg        |    1 +
+ clinicq-booking/frontend/src/App.jsx               |  771 ++++++-
+ .../frontend/src/api/appointmentsApi.js            |   26 +-
+ clinicq-booking/frontend/src/styles.css            |  378 +++-
+ docs/COMPLETION_REPORT.md                          |   37 +
+ docs/PLAN.md                                       |   11 +
+ docs/SPECIFICATION.md                              |   53 +
+ docs/evidence/api-results.json                     | 2365 ++++++++++++++++++++
+ docs/evidence/backend-build.txt                    |   12 +
+ docs/evidence/backend-startup.txt                  |   40 +
+ docs/evidence/backend-tests.xml                    |   32 +
+ docs/evidence/browser-results.json                 |   15 +
+ docs/evidence/desktop.png                          |  Bin 0 -> 269620 bytes
+ docs/evidence/frontend-build.txt                   |   13 +
+ docs/evidence/history-after-restart.json           |   35 +
+ docs/evidence/history-before-restart.json          |   35 +
+ docs/evidence/history.png                          |  Bin 0 -> 276105 bytes
+ docs/evidence/mobile.png                           |  Bin 0 -> 206670 bytes
+ submission.md                                      |  216 +-
+ tests/api_integration.py                           |  105 +
+ tests/browser.mjs                                  |   38 +
+ 37 files changed, 4367 insertions(+), 220 deletions(-)
+
+git status --short
+(empty output: clean)
+
+Protected original files: unchanged. No .env/build/node_modules tracked.
+```
 
 Gradle wrapper8.10.2 gốc + Java17: `gradlew.bat test bootJar` thành công (exit0). `gradlew.bat bootRun` khởi động thành công cổng8080, health trả TODAY2026-12-23. Kết nối CSDL thử bằng DB_URL3307 và đối số `--spring.datasource.password=` vì biến môi trường rỗng bị PowerShell bỏ, trong khi .env gốc vẫn chứa mật khẩu mẫu. Bằng chứng: backend-build.txt, backend-startup.txt, frontend-build.txt.
 
